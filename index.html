@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="nl" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Olli's Burgers Bar in Dilbeek serveert verse huisgemaakte burgers, takeaway en een premium restaurantbeleving."
+    />
+    <title>Olli's Burgers Bar | De beste burgers van Dilbeek</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              carbon: "#080706",
+              charcoal: "#12100d",
+              espresso: "#1d1712",
+              bone: "#f8f1e7",
+              mist: "#d9cfbf",
+              gold: "#c8a96a",
+              copper: "#9f5f32",
+              wine: "#4a1717",
+              olive: "#6c705c",
+            },
+            fontFamily: {
+              display: ['"Cormorant Garamond"', "Georgia", "serif"],
+              body: ["Manrope", "ui-sans-serif", "system-ui"],
+            },
+            boxShadow: {
+              lift: "0 22px 70px rgba(0, 0, 0, 0.42)",
+              gold: "0 18px 46px rgba(200, 169, 106, 0.18)",
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-carbon font-body text-bone antialiased">
+    <header class="fixed inset-x-0 top-0 z-50 border-b border-gold/15 bg-carbon/86 backdrop-blur-xl">
+      <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Hoofdnavigatie">
+        <a href="#home" class="group flex items-center gap-3" aria-label="Olli's Burgers Bar startpagina">
+          <span class="grid h-11 w-11 place-items-center border border-gold/55 bg-black text-lg font-semibold text-gold transition group-hover:border-bone group-hover:text-bone">
+            O
+          </span>
+          <span>
+            <span class="block font-display text-2xl font-semibold leading-none text-bone">Olli's</span>
+            <span class="block text-[10px] font-bold uppercase text-gold/80">Burgers Bar</span>
+          </span>
+        </a>
+
+        <div class="hidden items-center gap-9 text-xs font-bold uppercase text-bone/58 md:flex">
+          <a class="transition hover:text-gold" href="#menu">Menu</a>
+          <a class="transition hover:text-gold" href="#waarom">Experience</a>
+          <a class="transition hover:text-gold" href="#reviews">Reviews</a>
+          <a class="transition hover:text-gold" href="#reserveer">Reserveer</a>
+        </div>
+
+        <a
+          href="tel:+32484508256"
+          class="hidden border border-gold/45 px-5 py-2.5 text-xs font-extrabold uppercase text-gold transition hover:-translate-y-0.5 hover:border-gold hover:bg-gold hover:text-black md:inline-flex"
+        >
+          Bel nu
+        </a>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="relative min-h-screen overflow-hidden pt-24">
+        <img
+          class="absolute inset-0 h-full w-full object-cover object-center"
+          src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000235-8bebb8bebd/700/OLLI-S.webp?ph=3c6f8c4ca2"
+          alt="Verse signature burger van Olli's Burgers Bar"
+        />
+        <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(8,7,6,0.96)_0%,rgba(8,7,6,0.86)_34%,rgba(8,7,6,0.43)_66%,rgba(8,7,6,0.72)_100%)]"></div>
+        <div class="absolute inset-x-0 bottom-0 h-44 bg-gradient-to-t from-carbon to-transparent"></div>
+
+        <div class="relative mx-auto grid min-h-[calc(100vh-6rem)] max-w-7xl items-end gap-10 px-5 pb-10 lg:grid-cols-[0.95fr_0.75fr] lg:px-8 lg:pb-16">
+          <div class="max-w-3xl">
+            <p class="mb-6 flex items-center gap-4 text-[11px] font-extrabold uppercase text-gold">
+              <span class="h-px w-12 bg-gold/70"></span>
+              Dilbeek | Premium burgers
+            </p>
+            <h1 class="font-display text-6xl font-semibold leading-[0.88] text-bone sm:text-7xl lg:text-8xl">
+              De beste burgers van Dilbeek
+            </h1>
+            <p class="mt-7 max-w-xl text-base font-medium leading-8 text-bone/72 sm:text-lg">
+              Huisgemaakte burgers, premium ingredienten en een intieme bar-sfeer. Tafelen, afhalen of bestellen: alles draait om smaak zonder compromis.
+            </p>
+
+            <div class="mt-9 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#reserveer"
+                class="inline-flex items-center justify-center bg-gold px-7 py-4 text-sm font-extrabold uppercase text-black shadow-gold transition hover:-translate-y-1 hover:bg-bone"
+              >
+                Reserveer een tafel
+              </a>
+              <a
+                href="https://www.ubereats.com/be-nl/store/ollis-burgers-bar/vTgtLux2Szi0nY9hnhaVog"
+                class="inline-flex items-center justify-center border border-bone/22 bg-black/28 px-7 py-4 text-sm font-extrabold uppercase text-bone backdrop-blur transition hover:-translate-y-1 hover:border-gold hover:text-gold"
+              >
+                Bestel nu
+              </a>
+            </div>
+          </div>
+
+          <div class="grid gap-3 border-y border-gold/18 py-4 sm:grid-cols-3 lg:grid-cols-1">
+            <div class="grid grid-cols-[80px_1fr] items-center gap-4 border-b border-white/10 pb-4 sm:block sm:border-b-0 sm:pb-0 lg:grid lg:border-b lg:pb-4">
+              <p class="font-display text-4xl font-semibold text-gold">15</p>
+              <p class="text-xs font-bold uppercase text-bone/58">minuten gemiddelde afhaaltijd</p>
+            </div>
+            <div class="grid grid-cols-[80px_1fr] items-center gap-4 border-b border-white/10 pb-4 sm:block sm:border-b-0 sm:pb-0 lg:grid lg:border-b lg:pb-4">
+              <p class="font-display text-4xl font-semibold text-gold">25</p>
+              <p class="text-xs font-bold uppercase text-bone/58">personen in privezaal</p>
+            </div>
+            <div class="grid grid-cols-[80px_1fr] items-center gap-4 sm:block lg:grid">
+              <p class="font-display text-4xl font-semibold text-gold">1700</p>
+              <p class="text-xs font-bold uppercase text-bone/58">Dilbeek, Itterbeeksebaan</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="menu" class="bg-carbon px-5 py-20 lg:px-8">
+        <div class="mx-auto max-w-7xl">
+          <div class="mx-auto max-w-3xl text-center">
+            <p class="text-[11px] font-extrabold uppercase text-gold">Signature selection</p>
+            <h2 class="mt-4 font-display text-5xl font-semibold leading-tight text-bone sm:text-6xl">Burgers met restaurant-allure</h2>
+            <p class="mt-5 text-sm leading-7 text-bone/58">
+              Een compacte preview van Olli's favorieten, gemaakt voor gasten die iets genereus, vers en verzorgd willen.
+            </p>
+          </div>
+
+          <div class="mt-12 grid gap-5 lg:grid-cols-4">
+            <article class="group overflow-hidden border border-gold/35 bg-charcoal shadow-lift transition hover:-translate-y-1 hover:border-gold lg:col-span-2 lg:row-span-2">
+              <div class="relative h-72 overflow-hidden sm:h-96 lg:h-[490px]">
+                <img
+                  class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000235-8bebb8bebd/700/OLLI-S.webp?ph=3c6f8c4ca2"
+                  alt="Olli's signature burger"
+                />
+                <span class="absolute left-5 top-5 border border-gold/70 bg-black/70 px-4 py-2 text-[10px] font-extrabold uppercase text-gold backdrop-blur">
+                  Signature burger
+                </span>
+              </div>
+              <div class="p-6 sm:p-8">
+                <div class="flex items-start justify-between gap-5">
+                  <div>
+                    <h3 class="font-display text-4xl font-semibold text-bone">Olli's Burger</h3>
+                    <p class="mt-3 text-sm leading-7 text-bone/62">Rundsvlees, smeltkaas, frisse kruiden, huisgemaakte saus en zachte brioche.</p>
+                  </div>
+                  <p class="font-display text-4xl font-semibold text-gold">18,90&euro;</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="group overflow-hidden border border-white/10 bg-white/[0.035] transition hover:-translate-y-1 hover:border-gold/55 hover:bg-white/[0.055]">
+              <div class="h-56 overflow-hidden">
+                <img
+                  class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000230-8ddfa8ddfb/700/BQQ.webp?ph=3c6f8c4ca2"
+                  alt="BBQ burger"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <h3 class="font-display text-3xl font-semibold text-bone">BBQ Burger</h3>
+                  <p class="font-display text-3xl font-semibold text-gold">16,50&euro;</p>
+                </div>
+                <p class="mt-3 text-sm leading-6 text-bone/58">Gerookte BBQ-saus, krokante spek, cheddar, ui en sappig gegrilde burger.</p>
+              </div>
+            </article>
+
+            <article class="group overflow-hidden border border-white/10 bg-white/[0.035] transition hover:-translate-y-1 hover:border-gold/55 hover:bg-white/[0.055]">
+              <div class="h-56 overflow-hidden">
+                <img
+                  class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000231-2547225474/700/CHIKKEN%20REED.webp?ph=3c6f8c4ca2"
+                  alt="Chicken burger"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <h3 class="font-display text-3xl font-semibold text-bone">Chicken Reed</h3>
+                  <p class="font-display text-3xl font-semibold text-gold">15,90&euro;</p>
+                </div>
+                <p class="mt-3 text-sm leading-6 text-bone/58">Malse kip, frisse salade, romige saus en een licht pikante afwerking.</p>
+              </div>
+            </article>
+
+            <article class="group overflow-hidden border border-white/10 bg-white/[0.035] transition hover:-translate-y-1 hover:border-gold/55 hover:bg-white/[0.055]">
+              <div class="h-56 overflow-hidden">
+                <img
+                  class="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+                  src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000233-1d5b31d5b5/700/VEGETAL.webp?ph=3c6f8c4ca2"
+                  alt="Vegetarische burger"
+                />
+              </div>
+              <div class="p-5">
+                <div class="flex items-start justify-between gap-4">
+                  <h3 class="font-display text-3xl font-semibold text-bone">Vegetal</h3>
+                  <p class="font-display text-3xl font-semibold text-gold">14,90&euro;</p>
+                </div>
+                <p class="mt-3 text-sm leading-6 text-bone/58">Vegetarische burger met knapperige groenten, kaas en kruidige Olli's saus.</p>
+              </div>
+            </article>
+
+            <div class="border border-gold/18 bg-espresso p-6 lg:col-span-1">
+              <p class="text-[11px] font-extrabold uppercase text-gold">Takeaway</p>
+              <p class="mt-5 font-display text-3xl font-semibold leading-tight text-bone">Afhalen kan vaak al na 15 minuten.</p>
+              <a href="tel:+32484508256" class="mt-7 inline-flex text-sm font-extrabold uppercase text-gold underline decoration-gold/50 underline-offset-8 transition hover:text-bone">
+                Bel om te bestellen
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="waarom" class="border-y border-gold/10 bg-[#100d0a] px-5 py-20 lg:px-8">
+        <div class="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[0.88fr_1fr] lg:items-center">
+          <div class="relative border border-white/10 bg-black p-3 shadow-lift">
+            <img
+              class="h-[430px] w-full object-cover"
+              src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000363-1d2d21d2d5/700/IMG_1416%20%281%29.webp?ph=3c6f8c4ca2"
+              alt="Bar van Olli's Burgers Bar in Dilbeek"
+            />
+            <div class="absolute bottom-7 left-7 right-7 border border-gold/24 bg-carbon/82 p-5 backdrop-blur">
+              <p class="font-display text-3xl font-semibold text-bone">Een intieme bar in Dilbeek</p>
+              <p class="mt-2 text-sm leading-6 text-bone/58">Voor familie, vrienden, collega's en kleine groepen tot 25 personen.</p>
+            </div>
+          </div>
+
+          <div>
+            <p class="flex items-center gap-4 text-[11px] font-extrabold uppercase text-gold">
+              <span class="h-px w-10 bg-gold/70"></span>
+              Waarom Olli's
+            </p>
+            <h2 class="mt-4 font-display text-5xl font-semibold leading-tight text-bone sm:text-6xl">Premium burgers, rustig geserveerd.</h2>
+            <div class="mt-10 divide-y divide-white/10 border-y border-white/10">
+              <div class="grid gap-3 py-6 sm:grid-cols-[180px_1fr]">
+                <p class="text-sm font-extrabold uppercase text-gold">Vers</p>
+                <p class="text-sm leading-7 text-bone/64">Elke burger wordt huisgemaakt met zorgvuldig gekozen vlees, groenten, kaas en sauzen.</p>
+              </div>
+              <div class="grid gap-3 py-6 sm:grid-cols-[180px_1fr]">
+                <p class="text-sm font-extrabold uppercase text-gold">Snel</p>
+                <p class="text-sm leading-7 text-bone/64">Afhalen kan ter plaatse, vaak al na ongeveer 15 minuten na je bestelling.</p>
+              </div>
+              <div class="grid gap-3 py-6 sm:grid-cols-[180px_1fr]">
+                <p class="text-sm font-extrabold uppercase text-gold">Gezellig</p>
+                <p class="text-sm leading-7 text-bone/64">Een moderne, warme setting met gastvrije bediening en een verzorgd ritme aan tafel.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="bg-carbon px-5 py-20 lg:px-8">
+        <div class="mx-auto max-w-7xl">
+          <div class="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+            <div class="max-w-2xl">
+              <p class="text-[11px] font-extrabold uppercase text-gold">Guest notes</p>
+              <h2 class="mt-4 font-display text-5xl font-semibold leading-tight text-bone sm:text-6xl">Smaak die blijft nazinderen</h2>
+            </div>
+            <p class="max-w-sm text-sm leading-7 text-bone/52">Realistische ervaringen van gasten die komen voor burgers, service en sfeer.</p>
+          </div>
+
+          <div class="mt-12 grid gap-5 md:grid-cols-3">
+            <figure class="border border-white/10 bg-white/[0.035] p-7 transition hover:-translate-y-1 hover:border-gold/55">
+              <div class="text-sm text-gold" aria-label="5 sterren">★★★★★</div>
+              <blockquote class="mt-7 font-display text-2xl font-medium leading-8 text-bone">
+                "Super sappige burgers en heel vriendelijke bediening. De Olli's burger is echt een aanrader."
+              </blockquote>
+              <figcaption class="mt-7 text-xs font-extrabold uppercase text-bone/50">Sarah V.</figcaption>
+            </figure>
+            <figure class="border border-white/10 bg-white/[0.035] p-7 transition hover:-translate-y-1 hover:border-gold/55">
+              <div class="text-sm text-gold" aria-label="5 sterren">★★★★★</div>
+              <blockquote class="mt-7 font-display text-2xl font-medium leading-8 text-bone">
+                "Bestelling was snel klaar, frietjes krokant en de BBQ burger had veel smaak. Perfect voor takeaway."
+              </blockquote>
+              <figcaption class="mt-7 text-xs font-extrabold uppercase text-bone/50">Nicolas D.</figcaption>
+            </figure>
+            <figure class="border border-white/10 bg-white/[0.035] p-7 transition hover:-translate-y-1 hover:border-gold/55">
+              <div class="text-sm text-gold" aria-label="5 sterren">★★★★★</div>
+              <blockquote class="mt-7 font-display text-2xl font-medium leading-8 text-bone">
+                "Gezellige zaak in Dilbeek. We kwamen met vrienden en alles voelde verzorgd, warm en lekker."
+              </blockquote>
+              <figcaption class="mt-7 text-xs font-extrabold uppercase text-bone/50">Lina M.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="reserveer" class="bg-[#130f0b] px-5 py-20 lg:px-8">
+        <div class="mx-auto grid max-w-7xl overflow-hidden border border-gold/28 bg-bone text-black shadow-lift lg:grid-cols-[1fr_0.78fr]">
+          <div class="p-8 sm:p-12 lg:p-16">
+            <p class="text-[11px] font-extrabold uppercase text-copper">Reservatie</p>
+            <h2 class="mt-5 font-display text-5xl font-semibold leading-[0.95] sm:text-7xl">Boek je tafel nu.</h2>
+            <p class="mt-6 max-w-xl text-base leading-8 text-black/64">
+              Bel ons voor reservaties of plaats je takeaway bestelling. Wij bevestigen je reservatie en zorgen dat je bezoek vlot begint.
+            </p>
+            <div class="mt-9 grid gap-3 sm:grid-cols-2">
+              <a
+                href="tel:+32484508256"
+                class="inline-flex items-center justify-center bg-black px-6 py-4 text-sm font-extrabold uppercase text-bone transition hover:-translate-y-1 hover:bg-wine"
+              >
+                +32 (0)484 50 82 56
+              </a>
+              <a
+                href="mailto:okloostermeyer@gmail.com?subject=Reservatie%20Olli's%20Burgers%20Bar"
+                class="inline-flex items-center justify-center border border-black/22 px-6 py-4 text-sm font-extrabold uppercase text-black transition hover:-translate-y-1 hover:border-copper hover:text-copper"
+              >
+                Reserveer eenvoudig
+              </a>
+            </div>
+          </div>
+          <img
+            class="h-full min-h-96 w-full object-cover"
+            src="https://3c6f8c4ca2.clvaw-cdnwnd.com/bd73bf25ab51d5ef7f975e4c6fdec459/200000230-8ddfa8ddfb/700/BQQ.webp?ph=3c6f8c4ca2"
+            alt="BBQ burger bij Olli's Burgers Bar"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-gold/12 bg-black px-5 pb-24 pt-12 lg:px-8 lg:pb-12">
+      <div class="mx-auto grid max-w-7xl gap-10 md:grid-cols-[0.95fr_1fr_0.7fr]">
+        <div>
+          <p class="font-display text-4xl font-semibold text-bone">Olli's Burgers Bar</p>
+          <p class="mt-4 max-w-sm text-sm leading-7 text-bone/54">
+            Premium burgers, traditionele keuken, takeaway en een warme restaurantbeleving in Dilbeek.
+          </p>
+        </div>
+        <div class="grid gap-7 sm:grid-cols-2">
+          <div>
+            <p class="text-[11px] font-extrabold uppercase text-gold">Adres</p>
+            <p class="mt-4 text-sm leading-7 text-bone/62">Itterbeeksebaan 221<br />1700 Dilbeek, Belgie</p>
+          </div>
+          <div>
+            <p class="text-[11px] font-extrabold uppercase text-gold">Openingsuren</p>
+            <p class="mt-4 text-sm leading-7 text-bone/62">
+              Ma, Do, Zo: 12:00-14:00 / 18:00-22:00<br />
+              Vr, Za: 12:00-14:00 / 18:00-22:30<br />
+              Di, Wo: gesloten
+            </p>
+          </div>
+        </div>
+        <div>
+          <p class="text-[11px] font-extrabold uppercase text-gold">Volg en bestel</p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="https://www.facebook.com/olivierkloostermeyer/" class="border border-white/15 px-4 py-2 text-sm font-bold text-bone/68 transition hover:border-gold hover:text-gold">
+              Facebook
+            </a>
+            <a href="https://www.ubereats.com/be-nl/store/ollis-burgers-bar/vTgtLux2Szi0nY9hnhaVog" class="border border-white/15 px-4 py-2 text-sm font-bold text-bone/68 transition hover:border-gold hover:text-gold">
+              Uber Eats
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="fixed inset-x-0 bottom-0 z-50 border-t border-gold/16 bg-black/94 p-3 backdrop-blur md:hidden">
+      <div class="mx-auto grid max-w-md grid-cols-2 gap-3">
+        <a href="#reserveer" class="bg-gold px-4 py-3 text-center text-sm font-extrabold uppercase text-black">Reserveer</a>
+        <a href="https://www.ubereats.com/be-nl/store/ollis-burgers-bar/vTgtLux2Szi0nY9hnhaVog" class="border border-white/15 px-4 py-3 text-center text-sm font-extrabold uppercase text-bone">Bestel nu</a>
+      </div>
+    </div>
+  </body>
+</html>
